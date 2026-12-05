@@ -1,0 +1,10 @@
+ticket_id,concert_id,buyer_name,price_paid
+101,1,  Ana Silva ,9.50
+102,1,Ben Okafor,15.00
+103,2,Chloe Martin  , 29.99
+104,2,Dev Patel,30.00
+105,3,Elena Rossi,120
+106,3,  Farid Haddad,
+107,1,Grace Liu,14.99
+108,2,Hugo Brandit,
+109,1,Ivy Moreau,"  "

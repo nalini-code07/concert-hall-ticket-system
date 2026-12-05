@@ -1,0 +1,11 @@
+
+    
+    
+    truncate table "concert_hall"."main"."raw_tickets";
+    -- dbt seed --
+    
+          COPY "concert_hall"."main"."raw_tickets" FROM 'C:\Users\ADMIN\AutonomousLearning\_projects\Trainee-DBT-Engineer-Path-ojrov9\dbt-for-data-transformation-unit-7c91bd044ec5\seeds\raw_tickets.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        
+
+;
+  

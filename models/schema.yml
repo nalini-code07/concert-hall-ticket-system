@@ -1,0 +1,31 @@
+version: 2
+
+models:
+  - name: stg_tickets
+    columns:
+      - name: ticket_id
+        data_tests:
+        - unique
+        - not_null
+      - name: concert_id
+        data_tests:
+         - relationships:
+            arguments:
+              to: ref('raw_concerts')
+              field: concert_id
+            
+  - name: fct_tickets
+    columns:
+      - name: ticket_id
+        data_tests:
+          - unique
+          - not_null
+      - name: price_paid
+        data_tests:
+          - not_null
+      - name: price_band
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['concession', 'standard', 'premium']

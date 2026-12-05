@@ -1,0 +1,7 @@
+concert_hall:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: concert_hall.duckdb
+      threads: 1
